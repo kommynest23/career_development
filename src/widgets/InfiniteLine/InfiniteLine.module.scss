@@ -1,0 +1,74 @@
+@use '/src/App/styles/colors.scss';
+
+.infinite-line-wrapper {
+  position: relative;
+  width: 100%;
+  overflow-x: clip;
+}
+
+
+.scroller-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 200%;
+  height: 15px;
+  overflow: hidden;
+  background: white;
+  padding: 15px 0;
+  white-space: nowrap;
+  z-index: 20;
+  box-shadow: 0 0 10.6px 4px #C5319D59;
+  
+}
+
+.scroller-content {
+  display: inline-block;
+  animation: scroll 20s linear infinite;
+}
+
+.scroller-item {
+  display: inline-block;
+  margin: 0 5px;
+  padding: 0;
+  font-family: Roboto, serif;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  text-align: center;
+  vertical-align: middle;
+  color: colors.$blue;
+  
+  @media (max-width: 768px) {
+    margin: 1px;
+    font-size: 11px;
+  }
+}
+
+.gradient-line-back {
+  position: absolute;
+  left: -50%;
+  right: -50%;
+  width: auto;
+  height: 45px;
+  opacity: 1;
+  transform: rotate(-1.5deg);
+  background: linear-gradient(180deg, rgba(247, 70, 250, 0.76) 0%, rgba(255, 0, 4, 0.78) 100%);
+  box-shadow: 0 4px 4px 0 #00000040;
+  z-index: 1;
+
+  @media (max-width: 768px) {
+    transform: rotate(-3deg);
+    top: 5%;
+  }
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}

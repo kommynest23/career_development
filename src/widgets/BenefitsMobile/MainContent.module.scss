@@ -1,0 +1,111 @@
+@use '/src/App/styles/colors.scss';
+
+.benefits {
+  margin-top: clamp(40px, 8vw, 175px);
+  background-color: #FFFFFF;
+  padding: 0 clamp(16px, 4vw, 30px) clamp(31px, 8vw, 40px);
+
+  &__viewport {
+    overflow: hidden;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  &__cards {
+    display: flex;
+    transition: transform 0.3s ease;
+    gap: clamp(17px, 5vw, 24px);
+    width: 100%;
+  }
+
+  &__title {
+    color: colors.$blue;
+    font-family: 'Roboto';
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: clamp(16px, 5vw, 48px);
+    line-height: 100%;
+    letter-spacing: 0;
+    margin-bottom: clamp(13px, 4vw, 34px);
+  }
+
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: clamp(10px, 3vw, 20px);
+    margin-bottom: clamp(16px, 4vw, 24px);
+  }
+
+  &__arrow {
+    &_left,
+    &_right {
+      flex-shrink: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      padding: 8px;
+    }
+
+    &_image {
+      height: clamp(30px, 8vw, 45px);
+      width: auto;
+    }
+  }
+}
+
+.benefitsHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: clamp(16px, 4vw, 32px);
+  
+  @media (max-width: 480px) {
+    flex-direction: column;
+    gap: clamp(12px, 3vw, 16px);
+    align-items: flex-start;
+  }
+}
+
+.loading, .error, .empty {
+  text-align: center;
+  padding: 2rem;
+  font-size: clamp(14px, 4vw, 18px);
+}
+
+.error {
+  color: #d32f2f;
+  
+  button {
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background: #1976d2;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    
+    &:hover {
+      background: #1565c0;
+    }
+  }
+}
+
+.empty {
+  color: #666;
+}
+
+
+@media (min-width: 481px) and (max-width: 768px) {
+  .benefits__cards {
+    gap: clamp(20px, 4vw, 30px);
+  }
+}
+
+@media (min-width: 769px) {
+  .benefits {
+    display: none;
+  }
+}

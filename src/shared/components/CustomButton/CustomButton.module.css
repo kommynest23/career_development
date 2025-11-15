@@ -1,0 +1,103 @@
+/* Базовые стили кнопки */
+.MyBtn {
+    background-color: #1127EB;
+    font-family: 'Roboto';
+    font-weight: 600;
+    color: #FFFFFF;
+    border: none;
+    box-shadow: 0 8px 6px rgba(0, 0, 0, 0.15), 0 4px 4px rgba(0, 0, 0, 0.30);
+    cursor: pointer;
+}
+
+.MyBtn:hover {
+    background: linear-gradient(to bottom, #F746FAC2, #FF0004C7);
+}
+
+.headerInfo {
+    width: 540px;
+    height: 62px;
+    font-size: 24px;
+    margin: 15px 49px 30px 49px;
+    border-radius: 14px;
+}
+
+.header {
+    width: 202px;
+    height: 44px;
+    font-size: 18px;
+    border-radius: 10px;
+}
+
+.default {
+    width: 200px;
+    height: 44px;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+/* Медиа-запросы для headerInfo */
+@media (max-width: 1300px) {
+    .headerInfo {
+        display: block; 
+        width: 480px; 
+        margin: 20px auto; 
+    }
+}
+
+@media (max-width: 1024px) {
+    .headerInfo {
+        width: 80%;
+        max-width: 900px;
+        height: 60px;
+        font-size: 22px; 
+    }
+}
+
+@media (max-width: 800px) {
+    .headerInfo {
+        width: 90%;
+        max-width: 700px;
+        height: 50px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .headerInfo {
+        width: 90%;
+        max-width: 400px;
+        height: 50px;
+        font-size: 18px;
+    }
+}
+
+/* Медиа-запросы для header */
+@media (max-width: 1200px) {
+    .header{
+      width: 153px;
+      height: 44px;
+      font-size: 14px;
+    }
+}
+
+@media (max-width: 950px) {
+    .header{
+        font-size: 12px;
+        height: 38px;
+    }
+}
+
+@media (max-width: 805px) {
+    .header{
+      width: 118px;
+      height: 34px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        width: 153px;
+        height: 44px;
+        font-size: 12px;
+    }
+}

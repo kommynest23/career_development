@@ -1,0 +1,133 @@
+@use '/src/App/styles/colors.scss';
+
+.benefit {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: flex-start;
+  width: clamp(80px, 10vw, 180px);  
+  aspect-ratio: 180 / 187; 
+  height: clamp(83px, 11vw, 187px);
+  border-radius: 10px;
+  padding: clamp(12px, 2vw, 22px);
+  background-color: colors.$blue;
+
+  &__image {
+    height: clamp(30px, 3.5vw, 58px);
+  }
+
+  &__text-wrapper {
+    flex: 1;
+    width: 100%;
+    display: flex;
+    align-items: center;
+  }
+
+  &__text {
+    color: #FFFFFF;
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: clamp(8px, 1.3vw, 20px);
+    line-height: 100%;
+    letter-spacing: 0;
+    vertical-align: middle;
+  }
+}
+
+.editable {
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.301);
+    border-radius: 4px;
+  }
+}
+
+.editTextarea {
+  width: 100%;
+  border: 2px solid #1976d2;
+  border-radius: 4px;
+  padding: 8px;
+  font-size: inherit;
+  font-family: inherit;
+  resize: vertical;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+  &:focus {
+    outline: none;
+    border-color: #1565c0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+}
+
+.deleteButton {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: 50%;
+  background: #dc3545;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s ease, background-color 0.2s ease;
+  
+  &:hover {
+    background: #c82333;
+  }
+}
+
+.benefit:hover .deleteButton {
+  opacity: 1;
+}
+
+
+.benefit[data-index="1"] {
+  background: linear-gradient(109.6deg, #1127EB -13.62%, #B700CF 114.23%);
+}
+
+.benefit[data-index="2"] {
+  background: linear-gradient(166.07deg, #1127EB -18.35%, #B700CF 115.56%);
+}
+
+.benefit[data-index="3"] {
+  background: linear-gradient(332.81deg, #1127EB 23.85%, #B700CF 99.27%);
+}
+
+.benefit[data-index="4"] {
+  background: linear-gradient(143.07deg, #1127EB 0.18%, #B700CF 122.65%);
+}
+
+.benefit[data-index="5"] {
+  background: linear-gradient(180.92deg, #1127EB 16.1%, #B700CF 134.83%);
+}
+
+.benefit[data-index="6"] {
+  background: linear-gradient(109.6deg, #1127EB -13.62%, #B700CF 114.23%);
+}
+
+.benefit[data-index="7"] {
+  background: linear-gradient(332.81deg, #1127EB 23.85%, #B700CF 99.27%);
+}
+
+.benefit[data-index="8"] {
+  background: linear-gradient(166.07deg, #1127EB -18.35%, #B700CF 115.56%);
+}
+
+.benefit[data-index="9"] {
+  background: linear-gradient(143.07deg, #1127EB 0.18%, #B700CF 122.65%);
+}
+
+.benefit[data-index="10"] {
+  background: linear-gradient(180.92deg, #1127EB 16.1%, #B700CF 134.83%);
+}

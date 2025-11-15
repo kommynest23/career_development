@@ -1,0 +1,438 @@
+.container {
+    height: 641px;
+    background-image: url('/Group_177.png');
+    background-repeat: no-repeat;
+    background-position: right;
+    background-color: white;
+    background-size: auto 100%;
+    padding-bottom: 3em;
+    position: relative;
+}
+
+.header {
+    width: 617px;
+    height: 628px;
+    margin-left: 100px;
+    margin-top: 3em;
+}
+
+.headerTitle {
+    font-family: 'Roboto';
+    font-size: 64px;
+    font-weight: 600;
+    line-height: 100%;
+    margin-bottom: 20px;
+    padding-right: 40px;
+}
+
+.headerSubtitle {
+    font-family: 'Inter';
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 30px;
+    position: relative;
+}
+
+.headerActions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+    margin-top: 5px;
+}
+
+.editIcon, .deleteIcon {
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 4px;
+    background: white;
+    border: 1px solid #e0e0e0;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.editIcon {
+    position: absolute;
+    bottom: -25px;
+    right: 50%;
+}
+
+.deleteIcon{
+  border-radius: 50%;
+  position: absolute;
+  bottom: 70px;
+  left: 100px;
+  
+  &:hover {
+    .icon {
+      transform: scale(1.2);
+      filter: invert(16%) sepia(89%) saturate(6054%) hue-rotate(359deg) brightness(97%) contrast(117%);
+    }
+  }
+}
+
+.editIcon {
+  &:hover {
+    .icon {
+      transform: scale(1.2);
+      filter: invert(48%) sepia(79%) saturate(2476%) hue-rotate(86deg) brightness(118%) contrast(119%);
+    }
+  }
+}
+
+.icon {
+    width: 16px;
+    height: 16px;
+}
+
+.headerStatisticsCard {
+    border-radius: 10px;
+    margin-top: 45px;
+    background: #FBFBFB;
+    box-shadow: 0 16px 32px rgba(0, 0, 0, 0.40);
+    padding-top: 20px;
+}
+
+.headerList {
+    display: flex;
+    justify-content: space-between;
+    color: #1127EB;
+    margin: 15px 75px 15px 75px;
+}
+
+.listCont {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding: 10px;
+}
+
+.bigText {
+    font-family: 'Inter';
+    font-size: 40px;
+    font-weight: 600;
+    line-height: 100%;
+    text-align: center;
+}
+
+.smallText {
+    font-family: 'Inter';
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 100%;
+    text-align: center;
+    max-width: 110px;
+}
+
+.mobileImage {
+  display: none;
+}
+
+.loadingMessage, .errorMessage {
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.errorMessage {
+    color: #d32f2f;
+}
+
+@media (max-width: 1500px) {
+    .container {
+        background-size: auto 90%;
+    }
+}
+
+@media (max-width: 1400px) {
+    .container {
+        background-size: auto 80%;
+    }
+}
+
+@media (max-width: 1300px) {
+    .container {
+        background-size: auto 70%;
+    }
+
+    .header {
+        width: 500px;
+        margin-left: 40px; 
+        height: auto;
+    }
+    
+    .headerTitle {
+        font-size: 48px; 
+        margin-bottom: 15px; 
+        padding-right: 20px; 
+    }
+    
+    .headerSubtitle {
+        font-size: 18px; 
+        line-height: 1.4; 
+    }
+    
+    .headerStatisticsCard {
+        margin-top: 30px; 
+        padding: 15px 0; 
+    }
+    
+    .headerList {
+        margin: 10px 40px; 
+    }
+    
+    .bigText {
+        font-size: 32px; 
+    }
+    
+    .smallText {
+        font-size: 14px; 
+    }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    height: auto;
+    background-image: none;
+    padding: 40px; 
+  }
+  
+  .header {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    margin-top: 0;
+    padding-top: 0;
+    position: relative;
+    display: block;
+  }
+  
+  .headerTitle {
+    font-size: 48px; 
+    margin-bottom: 25px; 
+    padding-right: 0;
+    position: relative;
+    z-index: 3;
+    text-align: left;
+  }
+  
+  .headerSubtitle {
+    font-size: 18px; 
+    line-height: 1.5;
+    margin-bottom: -15px;
+    text-align: left;
+  }
+  
+  .mobileImage {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 0 0 0;
+    position: relative;
+    z-index: 1;
+    left: 48%; 
+    transform: translateX(-50%);
+  }
+  
+  .headerStatisticsCard {
+    margin-top: 25px; 
+    padding: 15px 0;
+    position: relative;
+    z-index: 2;
+    max-width: 900px;
+  }
+  
+  .headerList {
+    margin: 15px 50px; 
+    gap: 20px; 
+    flex-direction: row; 
+  }
+  
+  .bigText {
+    font-size: 32px; 
+    font-weight: 600;
+  }
+  
+  .smallText {
+    font-size: 16px; 
+    font-weight: 600;
+    max-width: 130px; 
+  }
+  .editIcon {
+    z-index: 10;
+  }
+}
+
+
+@media (max-width: 800px) {
+  .container {
+    height: auto;
+    background-image: none;
+    padding: 20px;
+  }
+  
+  .header {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    padding-top: 0;
+    position: relative;
+    display: block; 
+  }
+  
+  .headerTitle {
+    font-size: 40px;
+    margin-bottom: 15px;
+    padding-right: 0;
+    position: relative;
+    z-index: 3;
+    text-align: left; 
+  }
+  
+  .headerSubtitle {
+    font-size: 16px;
+    line-height: 1.4;
+    margin-bottom: -10px;
+    text-align: left; 
+  }
+  
+  .mobileImage {
+    display: block;
+    width: 100%;
+    max-width: 800px; 
+    margin: 0 0 0 0; 
+    position: relative;
+    z-index: 1;
+    left: 48%; 
+    transform: translateX(-50%);
+  }
+  
+  .headerStatisticsCard {
+    margin-top: 20px; 
+    padding: 10px 0;
+    position: relative;
+    z-index: 2; 
+  }
+  
+  .headerList {
+    margin: 10px 40px;
+    gap: 10px;
+  }
+  
+  .bigText {
+    font-size: 26px;
+    font-weight: 600;
+  }
+  
+  .smallText {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  /*.headerActions {
+    position: absolute;
+    top: 0;
+    right: 0;
+  }*/
+} 
+
+@media(max-width: 480px) {
+  .container {
+    height: auto;
+    background-image: none;
+    padding: 20px;
+  }
+  
+  .header {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    padding-top: 0;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .headerTitle {
+    font-size: 24px;
+    margin-bottom: 15px;
+    padding-right: 0;
+    position: relative;
+    z-index: 3;
+  }
+  
+  .headerSubtitle {
+    font-size: 12px;
+    line-height: 1.4;
+    margin-bottom: -10px;
+    position: relative;
+  }
+  
+  .mobileImage {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    margin: 0 auto 0 auto; 
+    position: relative;
+    z-index: 1;
+    left: 48%; 
+    transform: translateX(-50%);
+  }
+  
+  .headerStatisticsCard {
+    margin-top: 20px; 
+    padding: 10px 0;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 470px; 
+  }
+  
+  .headerList {
+    margin: 10px 20px;
+    gap: 15px;
+  }
+  
+  .bigText {
+    font-size: 16px;
+    font-weight: 600;
+  }
+  
+  .smallText {
+    font-size: 12px;
+    font-weight: 600;
+  }
+  
+  .listCont{
+    padding-left: 3px;
+  }
+
+  .deleteIcon {
+    padding: 3px;
+    bottom: 40px;
+    left: 85px;
+  }
+
+  .icon {
+    width: 10px;
+    height: 10px;
+  }
+
+  .editIcon{
+    padding: 3px;
+  }
+
+  @media (max-width: 380px) {
+    .headerList{
+      gap: 5px;
+    }
+    
+    .headerActions {
+      top: -10px;
+    }
+  }
+}

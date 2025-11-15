@@ -1,0 +1,157 @@
+@use '/src/App/styles/colors.scss';
+
+.roadmap {
+  position: relative;
+  margin-top: 102px;
+  display: flex;
+  flex-direction: column;
+  padding: 0 clamp(15px, 5vw, 58px) clamp(12px, 4vw, 53px);
+
+  @media (max-width: 1000px) {
+    margin-top: 24px;
+  }
+
+  &__title--main {
+    font-family: 'Roboto', sans-serif;
+    color: colors.$blue;
+    font-size: clamp(24px, 4vw, 64px);
+    font-weight: 600;
+  }
+
+  &__title--sub {
+    font-family: 'Roboto', sans-serif;
+    color: #111111;
+    font-size: clamp(24px, 4vw, 64px);
+    font-weight: 600;
+  }
+
+  &__map {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    img {
+      max-width: 100%;
+      height: auto;
+      width: 100%;
+      object-fit: contain;
+    }
+  }
+
+  &__checkpoints {
+    position: absolute;
+    bottom: -20px;
+
+    @media (max-width: 375px) {
+      bottom: -30px;  
+    }
+
+    &__deadline {
+      font-family: 'Roboto', sans-serif;
+      color: colors.$blue;
+      font-size: clamp(16px, 3vw, 48px);
+      font-weight: 600;
+    }
+
+    &__steps {
+      margin-top: 26px;
+      display: flex;
+      gap: 20px;
+
+      @media (max-width: 1000px) {
+        margin-top: 5px;
+      }
+    }
+  }
+}
+
+.step {
+  height: 70px;
+  position: relative;
+  width: 190px;
+  padding: 21px 0 21px 20px;
+  color: white;
+  font-size: 32px;
+  text-align: center;
+  font-weight: 600;
+  font-family: Roboto, sans-serif;
+  cursor: default;
+
+  @media (max-width: 1000px) {
+    height: 25px;
+    width: 80px;
+    padding: 10px 0 10px 10px;
+    font-size: 12px;
+  }
+  @media (max-width: 375px) {
+    width: 70px;
+  }
+}
+
+.step::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 0;
+  height: 0;
+  border-top: 56px solid transparent;
+  border-bottom: 56px solid transparent;
+  border-left: 20px solid white;
+  transform: translateY(-50%);
+  z-index: 1;
+
+  @media (max-width: 1000px) {
+    right: -10px;
+    border-top: 22.5px solid transparent;
+    border-bottom: 22.5px solid transparent;
+    border-left: 10px solid white;
+  }
+}
+
+
+.step::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: -20px;
+  width: 0;
+  height: 0;
+  border-top: 56px solid transparent;
+  border-bottom: 56px solid transparent;
+  border-left: 20px solid;
+  transform: translateY(-50%);
+  z-index: 1;
+
+  @media (max-width: 1000px) {
+    right: -10px;
+    border-top: 22.5px solid transparent;
+    border-bottom: 22.5px solid transparent;
+    border-left: 10px solid;
+  }
+}
+
+.step1 {
+  background-color: #4008C2;
+}
+
+.step1::after {
+  border-left-color: #4008C2;
+}
+
+.step2 {
+  background-color: #9824A8;
+}
+
+.step2::after {
+  border-left-color: #9824A8;
+}
+
+.step3 {
+  background-color: #DB2D8D;
+}
+
+.step3::after {
+  border-left-color: #DB2D8D;
+}
+

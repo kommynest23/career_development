@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+#about, #education, #benefits, #partners, #feedback, #faq { 
+    scroll-margin-top: 96px; 
+}
+
+@media (max-width: 768px) {
+  #about, #education, #benefits, #partners, #feedback, #faq {
+    scroll-margin-top: 80px;
+  }
+}
+
+@media (max-width: 480px) {
+  #about, #education, #benefits, #partners, #feedback, #faq {
+    scroll-margin-top: 70px;
+  }
+}

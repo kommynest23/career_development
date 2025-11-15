@@ -1,0 +1,173 @@
+.gradientBackground {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(to top, rgba(17, 39, 235, 1), rgba(183, 0, 207, 1));
+}
+
+.authWindow {
+  background-color: white;
+  border-radius: 3px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+  font-family: 'Inter', sans-serif;
+}
+
+.title {
+  color: #333;
+  margin-bottom: 1.5rem;
+  font-size: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.passwordContainer {
+  position: relative;
+  width: 100%;
+}
+
+.inputGroup {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.5rem;
+}
+
+.inputField {
+  width: 100%;
+  padding: 12px 40px 12px 15px; 
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.inputField:focus {
+  outline: none;
+  border-color: #a779e9;
+  box-shadow: 0 0 0 2px rgba(167, 121, 233, 0.2);
+}
+
+.rememberMe {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 5px 0;
+}
+
+.customCheckbox {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-left: 28px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.checkboxInput {
+  position: absolute;
+  opacity: 0;
+  height: 0;
+  width: 0;
+}
+
+.checkmark {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 20px;
+  width: 20px;
+  background-color: white;
+  border: 2px solid #4e54c8;
+  border-radius: 3px;
+  transition: background-color 0.2s;
+}
+
+.checkboxInput:checked ~ .checkmark {
+  background-color: #4e54c8;
+}
+
+.checkmark:after {
+  content: "";
+  position: absolute;
+  display: none;
+}
+
+.checkboxInput:checked ~ .checkmark:after {
+  display: block;
+}
+
+.customCheckbox .checkmark:after {
+  left: 6px;
+  top: 2px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.loginButton {
+  background-color: #4e54c8;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.loginButton:hover {
+  background-color: #3f43b5;
+}
+
+.logoutButton {
+  background-color: #ff4757;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 12px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  
+  &:hover {
+    background-color: #ab161d;
+  }
+}
+
+.toggleButton {
+  position: absolute;
+  right: 12px;
+  top: 0;
+  height: 100%;
+  background: none;
+  border: none;
+  cursor: pointer;
+  width: 24px;
+  opacity: 0.7;
+  transition: opacity 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  
+  &:hover {
+    opacity: 1;
+  }
+}
+
+.eyeIcon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}

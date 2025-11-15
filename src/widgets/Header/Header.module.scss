@@ -1,0 +1,231 @@
+@use '/src/App/styles/colors.scss';
+
+.header {
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row;
+  padding: 20px 100px;
+  box-shadow: 0 0 10.7px 0 #00000030;
+  z-index: 1000;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: colors.$white;
+
+  @media (max-width: 1200px) {
+    padding: 20px 60px;
+  }
+
+  @media (max-width: 992px) {
+    padding: 20px 40px;
+  }
+
+  @media (max-width: 768px) {
+    box-shadow: none;
+    padding: 20px 24px;
+    height: 80px;
+    justify-content: center;
+  }
+
+  @media (max-width: 480px) {
+    padding: 16px 20px;
+    height: 70px;
+  }
+
+  &__logo {
+    width: 155px;
+
+      @media (max-width: 950px) {
+        width: 135px;
+      }
+
+    @media (max-width: 768px) {
+      width: auto;
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    &__img {
+      width: 116px;
+      height: 56px;
+      cursor: pointer;
+
+      @media (max-width: 950px) {
+        width: 100px;
+      }
+
+      @media (max-width: 480px) {
+        width: 100px;
+        height: 48px;
+      }
+    }
+  }
+
+  &__burger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    z-index: 21;
+    position: absolute;
+    left: 24px;
+
+    @media (max-width: 768px) {
+      display: flex;
+    }
+
+    @media (max-width: 480px) {
+      left: 20px;
+    }
+
+    &-line {
+      width: 100%;
+      height: 3px;
+      background-color: colors.$blue;
+    }
+  }
+
+  &__content {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+
+    @media (max-width: 768px) {
+      position: fixed;
+      top: 0;
+      left: -100%;
+      width: 185px;
+      height: 394px;
+      background: white;
+      box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
+      flex-direction: column;
+      justify-content: flex-start;
+      z-index: 20;
+      overflow-y: auto;
+      gap: 10px;
+      opacity: 1;
+      padding: 55px 10px 5px;
+      border-top-right-radius: 10px;
+      border-bottom-right-radius: 10px;
+      border-bottom-left-radius: 10px;
+    }
+
+
+    &--open {
+      @media (max-width: 768px) {
+        left: 0;
+      }
+    }
+
+    &-inner {
+      display: flex;
+      align-items: center;
+
+      @media (max-width: 768px) {
+        flex-direction: column;
+        width: 100%;
+        height: 100%;
+        gap: 0;
+        align-items: flex-start;
+        justify-content: space-between;
+      }
+    }
+
+    &__text {
+      font-family: Inter, serif;
+      font-weight: 400;
+      font-style: Regular;
+      font-size: 16px;
+      line-height: 10px;
+      letter-spacing: 0;
+      text-align: center;
+      text-decoration: none;
+      color: colors.$black;
+      margin-right: 25px;
+
+      @media (max-width: 1210px) {
+        margin-right: 20px;
+        font-size: 16px;
+      }
+
+      @media (max-width: 1050px) {
+        margin-right: 20px;
+        font-size: 14px;
+      }
+
+      @media (max-width: 950px) {
+        margin-right: 10px;
+        font-size: 12px;
+      }
+
+      @media (max-width: 768px) {
+        margin-right: 0;
+        margin-bottom: 0;
+        font-size: 16px;
+        width: 100%;
+        text-align: left;
+        padding: 16px 0 16px 10px;
+        color: #363636;
+
+        &:last-child {
+          border-bottom: none;
+        }
+      }
+
+      &:hover {
+        color: colors.$light-blue;
+      }
+    }
+
+    &__btn {
+      width: 202px;
+      height: 44px;
+      gap: 10px;
+      border: none;
+      border-radius: 10px;
+      background: colors.$blue;
+      font-family: Inter, serif;
+      font-weight: 600;
+      font-style: Semi Bold;
+      font-size: 18px;
+      line-height: 100%;
+      text-align: center;
+      color: #FFFFFF;
+      cursor: pointer;
+
+      @media (max-width: 768px) {
+        width: 153px;
+        height: 44px;
+        max-width: 250px;
+        align-self: center;
+        justify-content: center;
+        font-family: Inter, serif;
+        font-weight: 600;
+        font-style: Semi Bold;
+        font-size: 12px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        text-align: center;
+      }
+
+      &:hover {
+        cursor: pointer;
+        background: linear-gradient(to bottom, #F746FAC2, #FF0004C7);
+        border: none;
+      }
+    }
+  }
+
+  &__overlay {
+    display: none;
+  }
+}

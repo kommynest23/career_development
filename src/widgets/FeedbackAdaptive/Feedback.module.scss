@@ -1,0 +1,80 @@
+@use '/src/App/styles/colors.scss';
+
+.feedback {
+  padding: 18px 0px 18px 0px;
+
+  &__title {
+    color: colors.$blue;
+    font-family: 'Roboto', sans-serif;
+    font-weight: 600;
+    margin-bottom: -6px;
+    font-style: normal;
+    font-size: clamp(16px, 5vw, 21px);
+    line-height: 100%;
+    letter-spacing: 0;
+    text-align: center;
+  }
+
+  &__viewport {
+    overflow: hidden;
+    padding: clamp(12px, 3.6vw, 15px) 0;
+    padding-inline: clamp(16px, 5vw, 21px);
+    scroll-padding-inline: clamp(16px, 5vw, 21px);
+
+    @media (max-width: 1599px) {
+      max-width: 400px;
+      //max-height: 240px;
+      margin-inline: auto;
+    }
+  }
+
+  &__cards {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+  }
+
+  &__control {
+    display: flex;
+    justify-content: center;
+    margin-top: 1px;
+    gap: 11px;
+  }
+
+  &__arrow {
+    display: flex;
+    width: 47px;
+    height: 29px;
+    justify-content: center;
+    align-items: center;
+  }
+
+  &__image {
+    cursor: pointer;
+    margin: auto;
+  }
+
+  &__progressbar {
+    position: relative;
+    overflow: hidden;
+    width: 148px;
+    height: 2px;
+    margin-top: 2px;
+    background: rgba(62, 62, 62, 0.27);
+    border-radius: 50px;
+
+    &_filled {
+      position: absolute;
+      height: 100%;
+      background: rgba(62, 62, 62, 1);
+      border-radius: 50px;
+      transition: all 0.5s;
+    }
+  }
+
+  &__container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+}
